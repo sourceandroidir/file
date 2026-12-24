@@ -1,58 +1,58 @@
 {
   "app_update": {
+    "enabled": true,
+    "force_update": false,
     "version": "2.1.0",
     "version_code": 210,
-    "changes": [
-      "افزوده شدن حالت تاریک (Dark Mode)",
-      "بهبود سرعت پخش فیلم و سریال",
-      "رفع باگ‌های گزارش شده در نسخه قبل"
-    ],
-    "download_link": "https://yourdomain.com/downloads/app-v2.1.0.apk"
+    "title": "نسخه جدید فیلم باران",
+    "message": "بهبود عملکرد برنامه",
+    "download_url": "https://example.com/filmbaran.apk"
   },
-  "banners_mob": {
-    "showcase": [
-      { "id": 1, "image_url": "https://yourdomain.com/banners/showcase_1.jpg", "action_url": "https://yourdomain.com/promo/1" },
-      { "id": 2, "image_url": "https://yourdomain.com/banners/showcase_2.jpg", "action_url": "https://yourdomain.com/promo/2" },
-      { "id": 3, "image_url": "https://yourdomain.com/banners/showcase_3.jpg", "action_url": "https://yourdomain.com/promo/3" }
-    ],
-    "movies": [
-      { "id": 101, "image_url": "https://yourdomain.com/banners/movie_1.jpg", "action_url": "app://movie/101" },
-      { "id": 102, "image_url": "https://yourdomain.com/banners/movie_2.jpg", "action_url": "app://movie/102" },
-      { "id": 103, "image_url": "https://yourdomain.com/banners/movie_3.jpg", "action_url": "app://movie/103" },
-      { "id": 104, "image_url": "https://yourdomain.com/banners/movie_4.jpg", "action_url": "app://movie/104" },
-      { "id": 105, "image_url": "https://yourdomain.com/banners/movie_5.jpg", "action_url": "app://movie/105" },
-      { "id": 106, "image_url": "https://yourdomain.com/banners/movie_6.jpg", "action_url": "app://movie/106" }
-    ],
-    "series": [
-      { "id": 201, "image_url": "https://yourdomain.com/banners/series_1.jpg", "action_url": "app://series/201" },
-      { "id": 202, "image_url": "https://yourdomain.com/banners/series_2.jpg", "action_url": "app://series/202" },
-      { "id": 203, "image_url": "https://yourdomain.com/banners/series_3.jpg", "action_url": "app://series/203" },
-      { "id": 204, "image_url": "https://yourdomain.com/banners/series_4.jpg", "action_url": "app://series/204" },
-      { "id": 205, "image_url": "https://yourdomain.com/banners/series_5.jpg", "action_url": "app://series/205" },
-      { "id": 206, "image_url": "https://yourdomain.com/banners/series_6.jpg", "action_url": "app://series/206" }
-    ]
-  }
-  "banners_tv": {
-    "showcase": [
-      { "id": 1, "image_url": "https://yourdomain.com/banners/showcase_1.jpg", "action_url": "https://yourdomain.com/promo/1" },
-      { "id": 2, "image_url": "https://yourdomain.com/banners/showcase_2.jpg", "action_url": "https://yourdomain.com/promo/2" },
-      { "id": 3, "image_url": "https://yourdomain.com/banners/showcase_3.jpg", "action_url": "https://yourdomain.com/promo/3" }
-    ],
-    "movies": [
-      { "id": 101, "image_url": "https://yourdomain.com/banners/movie_1.jpg", "action_url": "app://movie/101" },
-      { "id": 102, "image_url": "https://yourdomain.com/banners/movie_2.jpg", "action_url": "app://movie/102" },
-      { "id": 103, "image_url": "https://yourdomain.com/banners/movie_3.jpg", "action_url": "app://movie/103" },
-      { "id": 104, "image_url": "https://yourdomain.com/banners/movie_4.jpg", "action_url": "app://movie/104" },
-      { "id": 105, "image_url": "https://yourdomain.com/banners/movie_5.jpg", "action_url": "app://movie/105" },
-      { "id": 106, "image_url": "https://yourdomain.com/banners/movie_6.jpg", "action_url": "app://movie/106" }
-    ],
-    "series": [
-      { "id": 201, "image_url": "https://yourdomain.com/banners/series_1.jpg", "action_url": "app://series/201" },
-      { "id": 202, "image_url": "https://yourdomain.com/banners/series_2.jpg", "action_url": "app://series/202" },
-      { "id": 203, "image_url": "https://yourdomain.com/banners/series_3.jpg", "action_url": "app://series/203" },
-      { "id": 204, "image_url": "https://yourdomain.com/banners/series_4.jpg", "action_url": "app://series/204" },
-      { "id": 205, "image_url": "https://yourdomain.com/banners/series_5.jpg", "action_url": "app://series/205" },
-      { "id": 206, "image_url": "https://yourdomain.com/banners/series_6.jpg", "action_url": "app://series/206" }
+  "banners": {
+    "enabled": true,
+    "items": [
+      {
+        "id": 1,
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1643753072748-cac34c448e3f?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "type": "movie"
+      },
+      {
+        "id": 2,
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1631702825172-a9a848c473ad?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "type": "movie"
+      },
+      {
+        "id": 3,
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1774619755413-7c31ab3aabc3?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "type": "movie"
+      },
+      {
+        "id": 4,
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1643553517154-24eb7fd86437?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://unsplash.com",
+        "type": "web"
+      },
+      {
+        "id": 5,
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1760170437237-a3654545ab4c?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://unsplash.com",
+        "type": "web"
+      },
+      {
+        "id": 6,
+        "enabled": true,
+        "image": "https://images.unsplash.com/photo-1640127249305-793865c2efe1?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://unsplash.com",
+        "type": "web"
+      }
     ]
   }
 }
