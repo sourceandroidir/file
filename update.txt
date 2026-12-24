@@ -44,9 +44,9 @@
       },
       {
         "id": 4,
-        "enabled": false,
-        "image": "https://images.unsplash.com/photo-1643553517154-24eb7fd86437?auto=format&fit=crop&w=1600&q=85",
-        "link": "https://appbaran.github.io/AppFilmBaran/",
+        "enabled": true,
+        "image": "https://bitzu.ir/app/banners/1793861796_1793349590_1184118_streetfightertelesyncdubbanner.webp",
+        "link": "36440",
         "type": "web",
         "after_section": "homecinema_series"
       },
