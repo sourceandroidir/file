@@ -1,7 +1,7 @@
 {
   "app_update": {
     "enabled": true,
-    "force_update": true,
+    "force_update": false,
     "version": "2.1.1",
     "version_code": 211,
     "title": "نسخه جدید فیلم باران",
