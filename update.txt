@@ -7,7 +7,7 @@
     "changes": [
       "بازگردانی جستجوی شناسه فیلم در ویترین موبایل و تلویزیون",
       "بهبود نمایش بنرها و دریافت تنظیمات از سرور",
-      "کاهش درخواست‌های تکراری فهرست IroMusic",
+      "کاهش درخواست‌های تکراری فهرست ",
       "بهبود روانی صفحه ماهواره‌ها و اصلاح بارگذاری لوگوها",
       "بهبود رابط تلویزیون و فوکوس کنترل‌ها"
     ],
@@ -19,8 +19,8 @@
       {
         "id": 1,
         "is_active": true,
-        "image_url": "https://images.unsplash.com/photo-1643753072748-cac34c448e3f?auto=format&fit=crop&w=1600&q=85",
-        "action_url": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "image_url": "https://bitzu.ir/app/banners/1794518782_images%20(18).jpeg",
+        "action_url": "11808",
         "type": "movie"
       },
       {
