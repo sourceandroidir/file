@@ -2,16 +2,18 @@
   "app_update": {
     "enabled": true,
     "force_update": false,
-    "version": "2.1.0",
-    "version_code": 210,
+    "version": "2.1.1",
+    "version_code": 211,
     "title": "نسخه جدید فیلم باران",
-    "message": "بهبود عملکرد و رفع مشکلات برنامه",
+    "message": "بهبود عملکرد ویترین، نمایش بنرها و پایداری نسخه تلویزیون",
     "changelog": [
-      "بهبود نمایش بنرهای ویترین",
-      "افزودن امکان باز کردن فیلم با شناسه",
-      "بهبود عملکرد نسخه تلویزیون"
+      "رفع مشکل دریافت و نمایش بنرهای ویترین در موبایل و تلویزیون",
+      "افزودن بررسی آنلاین نسخه جدید از بخش برنامه‌ها",
+      "بهبود روانی ویترین تلویزیون و کنترل انیمیشن‌های خودکار",
+      "بهبود جستجوی صوتی و فوکوس کنترل تلویزیون"
     ],
-    "download_url": ""
+    "download_url": "",
+    "release_page": "https://appbaran.github.io/AppFilmBaran/"
   },
   "banners": {
     "enabled": true,
@@ -44,7 +46,7 @@
         "id": 4,
         "enabled": true,
         "image": "https://images.unsplash.com/photo-1643553517154-24eb7fd86437?auto=format&fit=crop&w=1600&q=85",
-        "link": "https://unsplash.com",
+        "link": "https://appbaran.github.io/AppFilmBaran/",
         "type": "web",
         "after_section": "homecinema_series"
       },
@@ -52,7 +54,7 @@
         "id": 5,
         "enabled": true,
         "image": "https://images.unsplash.com/photo-1760170437237-a3654545ab4c?auto=format&fit=crop&w=1600&q=85",
-        "link": "https://unsplash.com",
+        "link": "https://appbaran.github.io/AppFilmBaran/",
         "type": "web",
         "after_section": "newmovies"
       },
@@ -60,7 +62,7 @@
         "id": 6,
         "enabled": true,
         "image": "https://images.unsplash.com/photo-1640127249305-793865c2efe1?auto=format&fit=crop&w=1600&q=85",
-        "link": "https://unsplash.com",
+        "link": "https://appbaran.github.io/BaranVpn/",
         "type": "web",
         "after_section": "newseries"
       }
