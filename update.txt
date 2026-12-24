@@ -21,30 +21,30 @@
       {
         "id": 1,
         "enabled": true,
-        "image": "https://images.unsplash.com/photo-1643753072748-cac34c448e3f?auto=format&fit=crop&w=1600&q=85",
-        "link": "11808",
-        "type": "movie",
+        "image": "https://bitzu.ir/app/banners/1794588946_33591281-cf2e-4250-bf72-5587eba2af69.png",
+        "link": "https://appbaran.github.io/BaranVpn/",
+        "type": "web",
         "after_section": "livetv"
       },
       {
         "id": 2,
         "enabled": true,
-        "image": "https://images.unsplash.com/photo-1631702825172-a9a848c473ad?auto=format&fit=crop&w=1600&q=85",
-        "link": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "image": "https://bitzu.ir/app/banners/1794519843_images%20(19).jpeg",
+        "link": "35103",
         "type": "movie",
         "after_section": "satellite"
       },
       {
         "id": 3,
         "enabled": true,
-        "image": "https://images.unsplash.com/photo-1774619755413-7c31ab3aabc3?auto=format&fit=crop&w=1600&q=85",
-        "link": "11808",
+        "image": "https://bitzu.ir/app/banners/1794518102_images%20(17).jpeg",
+        "link": "36458",
         "type": "movie",
         "after_section": "homecinema_movies"
       },
       {
         "id": 4,
-        "enabled": true,
+        "enabled": false,
         "image": "https://images.unsplash.com/photo-1643553517154-24eb7fd86437?auto=format&fit=crop&w=1600&q=85",
         "link": "https://appbaran.github.io/AppFilmBaran/",
         "type": "web",
@@ -52,7 +52,7 @@
       },
       {
         "id": 5,
-        "enabled": true,
+        "enabled": false,
         "image": "https://images.unsplash.com/photo-1760170437237-a3654545ab4c?auto=format&fit=crop&w=1600&q=85",
         "link": "https://appbaran.github.io/AppFilmBaran/",
         "type": "web",
@@ -60,7 +60,7 @@
       },
       {
         "id": 6,
-        "enabled": true,
+        "enabled": false,
         "image": "https://images.unsplash.com/photo-1640127249305-793865c2efe1?auto=format&fit=crop&w=1600&q=85",
         "link": "https://appbaran.github.io/BaranVpn/",
         "type": "web",
