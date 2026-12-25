@@ -18,7 +18,7 @@
   "banners": {
     "enabled": true,
     "items": [
-      {
+      { 
         "id": 1,
         "enabled": true,
         "image": "https://github.com/sourceandroidir/file/blob/main/0f963102-6c72-4213-8645-9ce22350ad14.png?raw=true",
