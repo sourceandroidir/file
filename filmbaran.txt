@@ -20,7 +20,7 @@
     "items": [
       { 
         "id": 1,
-        "enabled": true,
+        "enabled": true, 
         "image": "https://github.com/sourceandroidir/file/blob/main/baran.png?raw=true",
         "link": "https://appbaran.github.io/BaranVpn/",
         "type": "web",
