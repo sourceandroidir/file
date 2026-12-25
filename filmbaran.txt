@@ -21,7 +21,7 @@
       { 
         "id": 1,
         "enabled": true,
-        "image": "https://github.com/sourceandroidir/file/blob/main/0f963102-6c72-4213-8645-9ce22350ad14.png?raw=true",
+        "image": "https://github.com/sourceandroidir/file/blob/main/baran.png?raw=true",
         "link": "https://appbaran.github.io/BaranVpn/",
         "type": "web",
         "after_section": "livetv"
