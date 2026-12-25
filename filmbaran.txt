@@ -1,0 +1,71 @@
+{
+  "app_update": {
+    "enabled": true,
+    "force_update": false,
+    "version": "2.1.1",
+    "version_code": 211,
+    "title": "نسخه جدید فیلم باران",
+    "message": "بهبود عملکرد ویترین، نمایش بنرها و پایداری نسخه تلویزیون",
+    "changelog": [
+      "رفع مشکل دریافت و نمایش بنرهای ویترین در موبایل و تلویزیون",
+      "افزودن بررسی آنلاین نسخه جدید از بخش برنامه‌ها",
+      "بهبود روانی ویترین تلویزیون و کنترل انیمیشن‌های خودکار",
+      "بهبود جستجوی صوتی و فوکوس کنترل تلویزیون"
+    ],
+    "download_url": "https://appbaran.github.io/AppFilmBaran/1.apk",
+    "release_page": "https://appbaran.github.io/AppFilmBaran/"
+  },
+  "banners": {
+    "enabled": true,
+    "items": [
+      {
+        "id": 1,
+        "enabled": true,
+        "image": "https://bitzu.ir/app/banners/1794588946_33591281-cf2e-4250-bf72-5587eba2af69.png",
+        "link": "https://appbaran.github.io/BaranVpn/",
+        "type": "web",
+        "after_section": "livetv"
+      },
+      {
+        "id": 2,
+        "enabled": true,
+        "image": "https://bitzu.ir/app/banners/1794519843_images%20(19).jpeg",
+        "link": "35103",
+        "type": "movie",
+        "after_section": "satellite"
+      },
+      {
+        "id": 3,
+        "enabled": true,
+        "image": "https://bitzu.ir/app/banners/1794518102_images%20(17).jpeg",
+        "link": "36458",
+        "type": "movie",
+        "after_section": "homecinema_movies"
+      },
+      {
+        "id": 4,
+        "enabled": true,
+        "image": "https://bitzu.ir/app/banners/1793861796_1793349590_1184118_streetfightertelesyncdubbanner.webp",
+        "link": "36440",
+        "type": "web",
+        "after_section": "homecinema_series"
+      },
+      {
+        "id": 5,
+        "enabled": false,
+        "image": "https://images.unsplash.com/photo-1760170437237-a3654545ab4c?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://appbaran.github.io/AppFilmBaran/",
+        "type": "web",
+        "after_section": "newmovies"
+      },
+      {
+        "id": 6,
+        "enabled": false,
+        "image": "https://images.unsplash.com/photo-1640127249305-793865c2efe1?auto=format&fit=crop&w=1600&q=85",
+        "link": "https://appbaran.github.io/BaranVpn/",
+        "type": "web",
+        "after_section": "newseries"
+      }
+    ]
+  }
+}
