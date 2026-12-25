@@ -26,6 +26,14 @@
         "type": "web",
         "after_section": "livetv"
       },
+          {
+        "id": 5,
+        "enabled": false,
+        "image": "https://github.com/sourceandroidir/file/blob/main/IMG_20261225_192230_661.webp?raw=true",
+        "link": "37078",
+        "type": "web",
+        "after_section": "newmovies"
+      },
       {
         "id": 2,
         "enabled": true,
@@ -50,14 +58,7 @@
         "type": "web",
         "after_section": "homecinema_series"
       },
-      {
-        "id": 5,
-        "enabled": false,
-        "image": "https://images.unsplash.com/photo-1760170437237-a3654545ab4c?auto=format&fit=crop&w=1600&q=85",
-        "link": "https://appbaran.github.io/AppFilmBaran/",
-        "type": "web",
-        "after_section": "newmovies"
-      },
+  
       {
         "id": 6,
         "enabled": false,
