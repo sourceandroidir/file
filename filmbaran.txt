@@ -11,7 +11,7 @@
       "افزودن بررسی آنلاین نسخه جدید از بخش برنامه‌ها",
       "بهبود روانی ویترین تلویزیون و کنترل انیمیشن‌های خودکار",
       "بهبود جستجوی صوتی و فوکوس کنترل تلویزیون"
-    ],
+    ], 
     "download_url": "https://appbaran.github.io/AppFilmBaran/1.apk",
     "release_page": "https://appbaran.github.io/AppFilmBaran/"
   },
