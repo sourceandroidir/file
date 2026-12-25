@@ -1,6 +1,6 @@
 {
   "app_update": {
-    "enabled": true,
+    "enabled": true, 
     "force_update": false,
     "version": "2.0.0",
     "version_code": 20,
