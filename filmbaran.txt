@@ -2,8 +2,8 @@
   "app_update": {
     "enabled": true,
     "force_update": false,
-    "version": "2.1.1",
-    "version_code": 211,
+    "version": "2.0.0",
+    "version_code": 20,
     "title": "نسخه جدید فیلم باران",
     "message": "بهبود عملکرد ویترین، نمایش بنرها و پایداری نسخه تلویزیون",
     "changelog": [
@@ -21,7 +21,7 @@
       {
         "id": 1,
         "enabled": true,
-        "image": "https://bitzu.ir/app/banners/1794588946_33591281-cf2e-4250-bf72-5587eba2af69.png",
+        "image": "https://github.com/sourceandroidir/file/blob/main/0f963102-6c72-4213-8645-9ce22350ad14.png?raw=true",
         "link": "https://appbaran.github.io/BaranVpn/",
         "type": "web",
         "after_section": "livetv"
