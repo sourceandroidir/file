@@ -66,6 +66,52 @@
         "link": "https://appbaran.github.io/BaranVpn/",
         "type": "web",
         "after_section": "newseries"
+      }   ,   {
+        "id": 7,
+        "enabled": true,
+        "image": "https://github.com/sourceandroidir/file/blob/main/4.webp?raw=true",
+        "link": "37117",
+        "type": "web",
+        "after_section": "newmovies"
+      },
+      {
+        "id": 8,
+        "enabled": true,
+        "image": "https://github.com/sourceandroidir/file/blob/main/1.jpg?raw=true",
+        "link": "11786",
+        "type": "web",
+        "after_section": "newmovies"
+      },
+       {
+        "id": 9,
+        "enabled": true,
+        "image": "https://github.com/sourceandroidir/file/blob/main/2.jpg?raw=true",
+        "link": "36978",
+        "type": "web",
+        "after_section": "newmovies"
+      },
+      {
+        "id": 10,
+        "enabled": true,
+        "image": "https://github.com/sourceandroidir/file/blob/main/5.jpg?raw=true",
+        "link": "37074",
+        "type": "web",
+        "after_section": "newmovies"
+      }, {
+        "id": 11,
+        "enabled": true,
+        "image": "https://github.com/sourceandroidir/file/blob/main/6.jpg?raw=true",
+        "link": "37133",
+        "type": "web",
+        "after_section": "newmovies"
+      },
+      {
+        "id": 12,
+        "enabled": true,
+        "image": "https://github.com/sourceandroidir/file/blob/main/7.jpg?raw=true",
+        "link": "8052",
+        "type": "web",
+        "after_section": "newmovies"
       }
     ]
   }
