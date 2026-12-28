@@ -36,7 +36,7 @@
       },
       {
         "id": 2,
-        "enabled": true,
+        "enabled": false,
         "image": "https://bitzu.ir/app/banners/1794519843_images%20(19).jpeg",
         "link": "35103",
         "type": "movie",
@@ -44,7 +44,7 @@
       },
       {
         "id": 3,
-        "enabled": true,
+        "enabled": false,
         "image": "https://bitzu.ir/app/banners/1794518102_images%20(17).jpeg",
         "link": "36458",
         "type": "movie",
@@ -52,7 +52,7 @@
       },
       {
         "id": 4,
-        "enabled": true,
+        "enabled": false,
         "image": "https://bitzu.ir/app/banners/1793861796_1793349590_1184118_streetfightertelesyncdubbanner.webp",
         "link": "36440",
         "type": "web",
