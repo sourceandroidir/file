@@ -2,8 +2,8 @@
   "app_update": {
     "enabled": true, 
     "force_update": false,
-    "version": "2.0.0",
-    "version_code": 20,  
+    "version": "2.0.4",
+    "version_code": 30,  
     "title": "نسخه جدید فیلم باران",
     "message": "بهبود عملکرد ویترین، نمایش بنرها و پایداری نسخه تلویزیون",
     "changelog": [
