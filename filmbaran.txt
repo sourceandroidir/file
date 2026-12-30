@@ -3,7 +3,7 @@
     "enabled": true,  
     "force_update": false, 
     "version": "2.0.3",
-    "version_code": 29,  
+    "version_code": 29,   
     "title": "نسخه جدید فیلم باران",
     "message": "بهبود عملکرد ویترین، نمایش بنرها و پایداری نسخه تلویزیون",
     "changelog": [
